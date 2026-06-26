@@ -21,6 +21,10 @@ The API will be available at:
 http://localhost:5000
 ```
 
+## Flow Diagram
+
+![Docker Compose app flow](docs/docker-compose-flow.svg)
+
 ## Available Endpoints
 
 - `GET /` - returns a basic server status message.
